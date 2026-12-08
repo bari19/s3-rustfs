@@ -7,10 +7,10 @@ curl -fsSL https://raw.githubusercontent.com/bari19/s3-rustfs/main/install-rustf
 
 
 Fully unattended mode with explicit parameters:
-curl -fsSL https://raw.githubusercontent.com/bari19/s3-rustfs/main/install-rustfs.sh | sudo bash -s -- \
+curl -fsSL https://raw.githubusercontent.com/bari19/s3-rustfs/main/install-rustfs.sh | tr -d '\r' | sudo bash -s -- \
   --disk /dev/sdb \
-  --fqdn servername.local.internal \
-  --ip 10.0.0.1 \
+  --fqdn qmsrmds3bucket.qcloud.internal \
+  --ip 10.21.0.181 \
   --yes
 
 
